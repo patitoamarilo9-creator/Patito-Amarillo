@@ -1,2 +1,5 @@
-# Patito-Amarillo
-Te invito a pasar este sábado una experiencia increíble
+# Invitación para una cena
+
+Sitio estático listo para publicarse en Vercel. `index.html` está en la raíz del proyecto y los recursos se encuentran en `estilo/`, `JavaScript/` e `imagenes/`.
+
+Para publicarlo, importa esta carpeta como proyecto en Vercel. No necesita comando de compilación ni configuración JSON.
